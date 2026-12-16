@@ -1,0 +1,118 @@
+# Salon Beauty Avenue: website mockup
+
+A one-page site for Salon Beauty Avenue (Loveland, OH), built to replace the look of the
+current Square page. **Booking stays on Square.** Every Book button opens the salon's existing
+Square booking page:
+
+https://book.squareup.com/appointments/bw7u2a21fih5d3/location/LQDZ6F1DPQ48B/services
+
+(Found Dec 16, 2026 by clicking "Book now" on https://salon-beauty-avenue-inc.square.site/.)
+
+Plain HTML, CSS and a little JavaScript. No framework and no build step.
+
+```
+index.html      the page
+css/style.css   styles (plum, rose and gold)
+js/main.js      open/closed status, today's hours, service tabs
+images/         put real photos here (empty for now)
+```
+
+To preview it, double-click `index.html`.
+
+---
+
+## Owner checklist (before launch)
+
+**Confirm these facts:**
+
+- [ ] **Address.** The mockup uses the Square address, *878 Augusta Blvd, Loveland, OH 45140*.
+      Another listing shows *10794 Montgomery Rd, Cincinnati, OH*. Which one is correct?
+- [ ] **Hours.** The mockup shows Mon, Tue, Thu, Fri 9 AM to 3 PM; Sat 9 AM to 5 PM; Wed and
+      Sun closed. These came from a listing, not from the owner. If they change, update both
+      the table in `index.html` and `HOURS` in `js/main.js`.
+- [ ] **Instagram.** The Square page links to `instagram.com/salon_beauty_avenue_`. The brief
+      also lists `instagram.com/farangisis`. The mockup uses the Square one. Which should it be?
+- [ ] **Email.** The site shows `ismatifarangis@gmail.com`, a personal Gmail address. A
+      business address such as hello@salonbeautyavenue.com is worth considering, but it has
+      not been changed.
+
+**Send these:**
+
+- [ ] 6 or more photos of your own real work for the gallery (balayage, highlights, cuts,
+      brows, color, updos). Stock photos of other people's hair must not be used as your work.
+- [ ] A stylist portrait and an About text: name, years of experience, specialties, languages.
+- [ ] Your cancellation policy: hours of notice and any fee.
+- [ ] Parking and entrance directions.
+- [ ] One 1200x630 photo for link previews, saved as `images/og-image.jpg`.
+
+**Fix in Square (the owner has to do these in the Square dashboard):**
+
+- [ ] **Delete "Haircut (Example Service)".** It is live and clients can book it right now.
+- [ ] **Fix the booking page colors.** On the first booking screen, the service text is white
+      on white and almost unreadable. Change the theme colors in Square Online.
+- [ ] **Fill in the cancellation policy.** Checkout currently shows a blank cancellation window.
+- [ ] Fix the service names: "Woman Cut" → Women's Cut, "Wash&Style" → Wash & Style,
+      "Eyebrows Lamination" → Eyebrow Lamination, "Up-Do's" → Updos, "Root Touch" → Root
+      Touch-Up, "Partial HL" / "Air Touch HL" → Partial Highlights / Air Touch Highlights.
+      The new site already uses the corrected names.
+- [ ] Optional: the "Let's go" button on the Square page does nothing, and the cart and search
+      icons suggest a shop that does not exist. Hide them once the new site is the main link.
+
+**Women's Cut options in Square:** booking currently offers Woman Cut Thick ($75, 1 hr 15 min),
+Kids Cut ($50, 30 min) and Woman Cut ($60, 1 hr). The site shows "$50+ / 30 min+" to match the
+Square menu. Is that the right summary?
+
+---
+
+## Put it live on GitHub Pages (free)
+
+Not done yet. Creating the public repo needs approval first.
+
+1. On GitHub, create a **public** repo named `salon-beauty-avenue`.
+2. Push these files to the `main` branch, with `index.html` at the repo root.
+3. In the repo, open **Settings → Pages → Build and deployment**, choose
+   **Deploy from a branch**, select `main` and `/ (root)`, then click Save.
+4. After about a minute the site is live at
+   `https://<github-username>.github.io/salon-beauty-avenue/`.
+5. In `index.html`, replace `REPLACE-USERNAME` (canonical link and structured data) with the
+   real username and push again.
+6. Change the salon's Instagram bio link to the new URL. Most clients arrive from Instagram.
+
+**Leave the Square site as it is.** Don't cancel or change it, because the Book buttons depend on it.
+
+## Custom domain (later, with owner approval)
+
+- `salonbeautyavenue.com` appeared available on Dec 16, 2026, at roughly $10 to $20 a year.
+  Check at the registrar before buying. `beautyavenuesalon.com` is taken. Backups:
+  `salonbeautyavenueohio.com`, `beautyavenueohio.com`.
+- **The owner buys it, in her own name and account.**
+- After purchase:
+  1. Add a file named `CNAME` at the repo root containing only `salonbeautyavenue.com`.
+  2. At the registrar, add DNS records:
+     - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+     - `CNAME` record for `www` → `<github-username>.github.io`
+  3. In **Settings → Pages**, enter the domain, wait for the DNS check, and tick **Enforce HTTPS**.
+  4. Update `REPLACE-USERNAME` URLs in `index.html` to `https://salonbeautyavenue.com/`.
+
+(The IP addresses are GitHub's published Pages addresses. Check
+https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-site before setup.)
+
+---
+
+## What the page looks like
+
+**Mobile (most visitors):** a dark plum header with the "BA" mark and a gold Book button. The
+hero shows the salon name in a large serif font, "Loveland, Ohio", a one-line promise, a live
+"Open now until 3:00 PM" or "Closed now · opens tomorrow at 9:00 AM" line, and two large buttons:
+gold **Book appointment** and outlined **Call**. Services appear under four pill tabs
+(Cut & Style, Color, Brows & Wax, Perm). Each service is a white card with its name, a one-line
+description, a bold price, the time, and a plum Book button. Below that: the About section with
+a dashed "Real photo here" box, a 2-column gallery of placeholder boxes, the address with
+Directions and Call buttons, the hours table with today highlighted, FAQ accordions, and a
+footer. A Call / Book bar stays fixed at the bottom of the screen.
+
+**Desktop:** the same sections, with nav links in the header, services in two columns, the
+About photo beside the text, a 3-column gallery, address and hours side by side, and no bottom bar.
+
+**Contrast:** every text and button pair meets WCAG AA. Button text is dark plum on gold
+or white on plum, never light on light, which was the Square page's main failure.
