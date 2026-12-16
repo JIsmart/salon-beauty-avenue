@@ -26,7 +26,8 @@ To preview it, double-click `index.html`.
 **Confirm these facts:**
 
 - [ ] **Address.** The mockup uses the Square address, *878 Augusta Blvd, Loveland, OH 45140*.
-      Another listing shows *10794 Montgomery Rd, Cincinnati, OH*. Which one is correct?
+      Another listing shows *10794 Montgomery Rd, Cincinnati, OH*, and **her Instagram bio
+      (Dec 16, 2026) says "Salon Bastille, Montgomery"**, so she may have moved. Which one is correct?
 - [ ] **Hours.** The mockup shows Mon, Tue, Thu, Fri 9 AM to 3 PM; Sat 9 AM to 5 PM; Wed and
       Sun closed. These came from a listing, not from the owner. If they change, update both
       the table in `index.html` and `HOURS` in `js/main.js`.
@@ -38,12 +39,14 @@ To preview it, double-click `index.html`.
 
 **Send these:**
 
-- [ ] 6 or more photos of your own real work for the gallery (balayage, highlights, cuts,
-      brows, color, updos). Stock photos of other people's hair must not be used as your work.
+- [x] Gallery: 6 photos taken from her own Instagram (@salon_beauty_avenue_) reel covers,
+      cropped to 4:5. Each one links to its post. Check that she's happy with the picks and crops,
+      and that the clients in them are OK with appearing on the website. To swap a photo, replace
+      the file in `images/` and keep the same name.
 - [ ] A stylist portrait and an About text: name, years of experience, specialties, languages.
 - [ ] Your cancellation policy: hours of notice and any fee.
 - [ ] Parking and entrance directions.
-- [ ] One 1200x630 photo for link previews, saved as `images/og-image.jpg`.
+- [x] Link-preview photo `images/og-image.jpg` (crop of the brunette balayage post). Replace it if she prefers another photo.
 
 **Fix in Square (the owner has to do these in the Square dashboard):**
 
