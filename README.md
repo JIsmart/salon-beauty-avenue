@@ -73,9 +73,9 @@ Not done yet. Creating the public repo needs approval first.
 3. In the repo, open **Settings → Pages → Build and deployment**, choose
    **Deploy from a branch**, select `main` and `/ (root)`, then click Save.
 4. After about a minute the site is live at
-   `https://<github-username>.github.io/salon-beauty-avenue/`.
-5. In `index.html`, replace `REPLACE-USERNAME` (canonical link and structured data) with the
-   real username and push again.
+   `https://jismart.github.io/salon-beauty-avenue/`.
+5. (Done) Canonical URL in `index.html` set to the GitHub Pages address.
+
 6. Change the salon's Instagram bio link to the new URL. Most clients arrive from Instagram.
 
 **Leave the Square site as it is.** Don't cancel or change it, because the Book buttons depend on it.
