@@ -6,7 +6,7 @@
     0: null,     // Sunday
     1: [9, 15],  // Monday
     2: [9, 15],  // Tuesday
-    3: null,     // Wednesday
+    3: [9, 15],  // Wednesday
     4: [9, 15],  // Thursday
     5: [9, 15],  // Friday
     6: [9, 17]   // Saturday

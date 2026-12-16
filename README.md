@@ -28,9 +28,11 @@ To preview it, double-click `index.html`.
 - [ ] **Address.** The mockup uses the Square address, *878 Augusta Blvd, Loveland, OH 45140*.
       Another listing shows *10794 Montgomery Rd, Cincinnati, OH*, and **her Instagram bio
       (Dec 16, 2026) says "Salon Bastille, Montgomery"**, so she may have moved. Which one is correct?
-- [ ] **Hours.** The mockup shows Mon, Tue, Thu, Fri 9 AM to 3 PM; Sat 9 AM to 5 PM; Wed and
-      Sun closed. These came from a listing, not from the owner. If they change, update both
-      the table in `index.html` and `HOURS` in `js/main.js`.
+- [ ] **Hours.** The site now shows Mon to Fri 9 AM to 3 PM, Sat 9 AM to 5 PM, Sun closed.
+      Wednesday was "closed" in the first listing, but Square showed "Open until 3:00 pm" on
+      Wednesday Dec 16, 2026, so it was changed. Square also has a hidden hours block that says
+      Mon to Sat 9 AM to 5 PM. Confirm the real hours with her. If they change, update both the
+      table in `index.html` and `HOURS` in `js/main.js`.
 - [ ] **Instagram.** The Square page links to `instagram.com/salon_beauty_avenue_`. The brief
       also lists `instagram.com/farangisis`. The mockup uses the Square one. Which should it be?
 - [ ] **Email.** The site shows `ismatifarangis@gmail.com`, a personal Gmail address. A
