@@ -164,6 +164,8 @@ h3 { font-size: 1.5rem; margin: 0 0 .75rem; }
 .svc.has-img { flex-direction: row; gap: 1rem; align-items: stretch; }
 .svc-img { flex: 0 0 96px; display: block; border-radius: 10px; overflow: hidden; background: var(--rose-100); align-self: flex-start; }
 .svc-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .25s ease; }
+.svc-img { position: relative; }
+.svc-img .tag { position: absolute; left: 0; right: 0; bottom: 0; padding: .2rem .3rem; background: rgba(42, 20, 40, .88); color: #fff; font-size: .72rem; font-weight: 700; text-align: center; letter-spacing: .02em; }
 .svc-img:hover img { transform: scale(1.05); }
 @media (min-width: 520px) { .svc-img { flex-basis: 120px; } }
 .svc h4 { margin: 0 0 .25rem; font-size: 1.12rem; color: var(--plum-900); }
