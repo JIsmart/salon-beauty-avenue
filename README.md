@@ -43,7 +43,14 @@ To preview it, double-click `index.html`.
       cropped to 4:5. Each one links to its post. Check that she's happy with the picks and crops,
       and that the clients in them are OK with appearing on the website. To swap a photo, replace
       the file in `images/` and keep the same name.
-- [ ] A stylist portrait and an About text: name, years of experience, specialties, languages.
+- [ ] **About photo:** the site uses her Instagram post of herself outside Paul Mitchell The School,
+      Cincinnati, holding certificates (post CRG2QsHHhNK). Confirm she likes it, or send a salon portrait.
+- [ ] **Perm and Updos photos were picked by looking at the images**, because the captions don't say
+      what they show. Perm = a before/after of straight hair turned curly (post Cwqsq80pNWt); Updos = a
+      pinned wedding updo (CZnLbxApdVA). Confirm these really are a perm and an updo.
+- [ ] Photos for services that have none on Instagram: Eyebrow Lamination, Eyebrow Tint, waxing,
+      Money Piece, Deep Mask, Virgin Color, Toner, Partial Perm.
+- [ ] About text: name, years of experience, specialties, languages.
 - [ ] Your cancellation policy: hours of notice and any fee.
 - [ ] Parking and entrance directions.
 - [x] Link-preview photo `images/og-image.jpg` (crop of the brunette balayage post). Replace it if she prefers another photo.
