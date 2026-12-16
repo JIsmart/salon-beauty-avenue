@@ -71,6 +71,28 @@
     chips.forEach(function (c) { var t = document.querySelector(c.getAttribute("href")); if (t) io.observe(t); });
   }
 
+  // Service photo carousels: dots follow the scroll position, arrows step one photo (wrapping)
+  Array.prototype.forEach.call(document.querySelectorAll(".svc-media"), function (m) {
+    var track = m.querySelector(".slides");
+    var dots = m.querySelectorAll(".dots i");
+    if (!track || dots.length < 2) return;
+    function idx() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function paint() { var k = idx(); Array.prototype.forEach.call(dots, function (d, n) { d.classList.toggle("on", n === k); }); }
+    function go(step) {
+      var n = dots.length, k = (idx() + step + n) % n;
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      track.scrollTo({ left: k * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
+    }
+    track.addEventListener("scroll", function () { window.requestAnimationFrame(paint); }, { passive: true });
+    m.querySelector(".prev").addEventListener("click", function () { go(-1); });
+    m.querySelector(".next").addEventListener("click", function () { go(1); });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    });
+    paint();
+  });
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();

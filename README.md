@@ -48,10 +48,12 @@ To preview it, double-click `index.html`.
 - [ ] **Perm and Updos photos were picked by looking at the images**, because the captions don't say
       what they show. Perm = a before/after of straight hair turned curly (post Cwqsq80pNWt); Updos = a
       pinned wedding updo (CZnLbxApdVA). Confirm these really are a perm and an updo.
-- [ ] **10 service cards use free Unsplash stock photos** (Unsplash License: free for commercial use,
-      no attribution required). Each is labeled "Example photo" and links to its Unsplash page, so it
-      is never presented as her work. Files: `images/card-stock-*.jpg`. Replace them with her own photos
-      when she has them: Eyebrow Lamination, Eyebrow Tint, waxing,
+- [ ] **Service cards are swipeable photo sets.** Her own Instagram photos come first (no label, link
+      to her post). Services with few or none of her photos also show free **Pexels** stock photos
+      (Pexels License: free for commercial use, no attribution needed), each labeled "Example photo" and
+      linked to its Pexels page, so stock is never presented as her work. To change photos, edit the
+      lists in `tools/build_services.py` and run `python tools/build_services.py`.
+      Services still without any of her own photos: Eyebrow Lamination, Eyebrow Tint, waxing,
       Money Piece, Deep Mask, Virgin Color, Toner, Partial Perm.
 - [ ] About text: name, years of experience, specialties, languages.
 - [ ] Your cancellation policy: hours of notice and any fee.
