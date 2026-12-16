@@ -161,13 +161,23 @@ h3 { font-size: 1.5rem; margin: 0 0 .75rem; }
   padding: 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .8rem;
 }
 .svc-body { display: flex; flex-direction: column; gap: .8rem; flex: 1; min-width: 0; }
-.svc.has-img { flex-direction: row; gap: 1rem; align-items: stretch; }
-.svc-img { flex: 0 0 96px; display: block; border-radius: 10px; overflow: hidden; background: var(--rose-100); align-self: flex-start; }
-.svc-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .25s ease; }
-.svc-img { position: relative; }
-.svc-img .tag { position: absolute; left: 0; right: 0; bottom: 0; padding: .2rem .3rem; background: rgba(42, 20, 40, .88); color: #fff; font-size: .72rem; font-weight: 700; text-align: center; letter-spacing: .02em; }
-.svc-img:hover img { transform: scale(1.05); }
-@media (min-width: 520px) { .svc-img { flex-basis: 120px; } }
+/* Photo cards: photo on top on phones, half photo / half text from 600px up */
+.svc.has-img { display: grid; grid-template-columns: 1fr; gap: 0; padding: 0; overflow: hidden; }
+.svc.has-img .svc-body { padding: 1.1rem 1.2rem 1.2rem; }
+.svc-img { position: relative; display: block; overflow: hidden; background: var(--rose-100); aspect-ratio: 1 / 1; }
+.svc-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.svc-img:hover img { transform: scale(1.04); }
+.svc-img .tag {
+  position: absolute; left: .6rem; bottom: .6rem; padding: .25rem .6rem; border-radius: 999px;
+  background: rgba(42, 20, 40, .88); color: #fff; font-size: .78rem; font-weight: 700; letter-spacing: .02em;
+}
+@media (min-width: 600px) {
+  .svc.has-img { grid-template-columns: 1fr 1fr; min-height: 320px; }
+  .svc-img { aspect-ratio: auto; height: 100%; }
+  .svc.has-img .svc-body { padding: 1.4rem 1.3rem; }
+  .svc.has-img h4 { font-size: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) { .svc-img img { transition: none; } .svc-img:hover img { transform: none; } }
 .svc h4 { margin: 0 0 .25rem; font-size: 1.12rem; color: var(--plum-900); }
 .svc p { margin: 0; color: var(--ink-soft); font-size: .98rem; }
 .svc-meta { display: flex; align-items: center; gap: .9rem; flex-wrap: wrap; margin-top: auto; }
