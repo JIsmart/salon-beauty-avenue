@@ -13,9 +13,12 @@ Plain HTML, CSS and a little JavaScript. No framework and no build step.
 ```
 index.html      the page
 css/style.css   styles (plum, rose and gold)
-js/main.js      open/closed status, today's hours, service tabs
-images/         put real photos here (empty for now)
+js/main.js      open/closed status, today's hours, category chips, photo carousels
+tools/build_services.py   generates the 20 service cards
+images/         her Instagram photos; images/cards/px-* are labeled Pexels examples
 ```
+
+Full write-up of the work: [WORK_SUMMARY.md](WORK_SUMMARY.md).
 
 To preview it, double-click `index.html`.
 
@@ -76,14 +79,13 @@ To preview it, double-click `index.html`.
       icons suggest a shop that does not exist. Hide them once the new site is the main link.
 
 **Women's Cut options in Square:** booking currently offers Woman Cut Thick ($75, 1 hr 15 min),
-Kids Cut ($50, 30 min) and Woman Cut ($60, 1 hr). The site shows "$50+ / 30 min+" to match the
-Square menu. Is that the right summary?
+Kids Cut ($50, 30 min) and Woman Cut ($60, 1 hr). The site lists all three on the Women's Cut card.
 
 ---
 
 ## Put it live on GitHub Pages (free)
 
-Not done yet. Creating the public repo needs approval first.
+Done Dec 16, 2026: live at https://jismart.github.io/salon-beauty-avenue/. Steps kept for reference.
 
 1. On GitHub, create a **public** repo named `salon-beauty-avenue`.
 2. Push these files to the `main` branch, with `index.html` at the repo root.
@@ -121,15 +123,16 @@ https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-
 **Mobile (most visitors):** a dark plum header with the "BA" mark and a gold Book button. The
 hero shows the salon name in a large serif font, "Loveland, Ohio", a one-line promise, a live
 "Open now until 3:00 PM" or "Closed now · opens tomorrow at 9:00 AM" line, and two large buttons:
-gold **Book appointment** and outlined **Call**. Services appear under four pill tabs
-(Cut & Style, Color, Brows & Wax, Perm). Each service is a white card with its name, a one-line
-description, a bold price, the time, and a plum Book button. Below that: the About section with
-a dashed "Real photo here" box, a 2-column gallery of placeholder boxes, the address with
-Directions and Call buttons, the hours table with today highlighted, FAQ accordions, and a
-footer. A Call / Book bar stays fixed at the bottom of the screen.
+gold **Book appointment** and outlined **Call**, over one of her photos. All 20 services follow,
+grouped under four jump chips (Cut & Style, Color, Brows & Wax, Perm). Each service is a
+swipeable photo card with its name, a one-line description, price, time and a gold Book button
+over a dark fade. Below that: the About section with her photo, a 2-column gallery of her
+Instagram work, the address with Directions and Call buttons, the hours table with today
+highlighted, FAQ accordions, and a footer. A Call / Book bar stays fixed at the bottom of the screen.
 
-**Desktop:** the same sections, with nav links in the header, services in two columns, the
-About photo beside the text, a 3-column gallery, address and hours side by side, and no bottom bar.
+**Desktop:** the same sections, with nav links in the header, two photo cards in the hero, service
+cards 3 per row with arrow buttons, the About photo beside the text, a 4-column gallery, address
+and hours side by side, and no bottom bar.
 
 **Contrast:** every text and button pair meets WCAG AA. Button text is dark plum on gold
 or white on plum, never light on light, which was the Square page's main failure.
