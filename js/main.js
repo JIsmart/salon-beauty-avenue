@@ -59,29 +59,17 @@
     if (row) row.classList.add("today");
   } catch (e) { /* status line is optional */ }
 
-  // Service category tabs (ARIA tabs pattern with arrow-key support)
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
-  function select(tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute("aria-selected", on ? "true" : "false");
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-    });
-    if (focus) tab.focus();
+  // Highlight the category chip for the section on screen
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".tabs a"));
+  if ("IntersectionObserver" in window && chips.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        chips.forEach(function (c) { c.classList.toggle("active", c.getAttribute("href") === "#" + e.target.id); });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    chips.forEach(function (c) { var t = document.querySelector(c.getAttribute("href")); if (t) io.observe(t); });
   }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () { select(tab, false); });
-    tab.addEventListener("keydown", function (e) {
-      var j = null;
-      if (e.key === "ArrowRight") j = (i + 1) % tabs.length;
-      if (e.key === "ArrowLeft") j = (i - 1 + tabs.length) % tabs.length;
-      if (e.key === "Home") j = 0;
-      if (e.key === "End") j = tabs.length - 1;
-      if (j !== null) { e.preventDefault(); select(tabs[j], true); }
-    });
-  });
-  if (tabs.length) select(tabs[0], false);
 
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
